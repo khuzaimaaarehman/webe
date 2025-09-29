@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase | Products</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">ShopEase</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> Cart</a></li>
+      </ul>
+      <div class="menu-btn" id="menuBtn"><i class="fas fa-bars"></i></div>
+    </nav>
+  </header>
+
+  <!-- Products -->
+  <section class="products-page">
+    <h1>Our Products</h1>
+    <div class="product-container">
+      <div class="product-card animate">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80" alt="Laptop">
+        <h3>Laptop Pro</h3>
+        <p>$899.99</p>
+        <button onclick="addToCart('Laptop Pro', 899.99)">Add to Cart</button>
+      </div>
+      <div class="product-card animate">
+        <img src="https://images.unsplash.com/photo-1519183071298-a2962be90b8e?auto=format&fit=crop&w=600&q=80" alt="Camera">
+        <h3>HD Camera</h3>
+        <p>$299.99</p>
+        <button onclick="addToCart('HD Camera', 299.99)">Add to Cart</button>
+      </div>
+      <div class="product-card animate">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=600&q=80" alt="Smartphone">
+        <h3>Smartphone X</h3>
+        <p>$699.99</p>
+        <button onclick="addToCart('Smartphone X', 699.99)">Add to Cart</button>
+      </div>
+      <div class="product-card animate">
+        <img src="https://images.unsplash.com/photo-1542293787938-c9e299b880b3?auto=format&fit=crop&w=600&q=80" alt="Leather Bag">
+        <h3>Leather Bag</h3>
+        <p>$129.99</p>
+        <button onclick="addToCart('Leather Bag', 129.99)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 ShopEase. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
